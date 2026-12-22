@@ -1,16 +1,43 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Dhruv Kapoor</h1>
+<h3 align="center">Indian IT Student with a strong learning curve in Cybersecurity and Data Analysis</h3>
 
-<!--
-**dhruv-atwork/dhruv-atwork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=dhruv-atwork&label=Profile%20views&color=0e75b6&style=flat" alt="dhruv-atwork" /> </p>
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on security tool [Recon-Pulse](https://dhruv-atwork.github.io/portfolio/404.html)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I’m currently learning **Web Fundamentals, Excel & Tableu,**
+
+- 👯 I’m planning to work on a live project [Patch Pulse](https://dhruv-atwork.github.io/portfolio/404.html)
+
+- 🤝 My Goal is [AI Red Teaming with a strong foundation in Data Analysis](https://dhruv-atwork.github.io/portfolio/404.html)
+
+- 👨‍💻 All of my projects are available at [https://dhruv-atwork.github.io/portfolio/](https://dhruv-atwork.github.io/portfolio/)
+
+- 📝 I regularly write articles on [https://medium.com/@dhruvkapoor.atwork](https://medium.com/@dhruvkapoor.atwork)
+
+- 💬 Ask me about **Python, How Websites work, Log Analysis, Data Cleaning, Overall Cybersecurity & Data Analysis**
+
+- 📫 How to reach me **dhruvkapoor.atwork@gmail.com**
+
+- 📄 Know about my experiences [https://dhruv-atwork.github.io/portfolio/resume-package.html](https://dhruv-atwork.github.io/portfolio/resume-package.html)
+
+- ⚡ Fun fact **data analysis and cybersecurity go hand in hand and only a few people actually talk about this.**
+
+### Blogs posts
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://twitter.com/dhruvatwork" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="dhruvatwork" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/dhruv-atwork" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhruv-atwork" height="30" width="40" /></a>
+<a href="https://instagram.com/dhruv_atwork" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dhruv_atwork" height="30" width="40" /></a>
+<a href="https://medium.com/@dhruvkapoor.atwork" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@dhruvkapoor.atwork" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dhruv-atwork&show_icons=true&locale=en&layout=compact" alt="dhruv-atwork" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dhruv-atwork&show_icons=true&locale=en" alt="dhruv-atwork" /></p>
