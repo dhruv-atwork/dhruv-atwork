@@ -27,8 +27,6 @@
 <!-- BLOG-POST-LIST:START -->
 - [Tutorials Taught Me, Labs Tested Me — My Cybersecurity Reality Check](https://medium.com/@dhruvkapoor.atwork/tutorials-taught-me-labs-tested-me-my-cybersecurity-reality-check-fc401ec31f29?source=rss-e089a7fd6016------2)
 - [The More I Learn, the Less I Feel Like I Know](https://medium.com/@dhruvkapoor.atwork/the-more-i-learn-the-less-i-feel-like-i-know-7361d280efeb?source=rss-e089a7fd6016------2)
-- [How a Simple Search Bar Turns Into a Security Nightmare](https://medium.com/@dhruvkapoor.atwork/how-a-simple-search-bar-turns-into-a-security-nightmare-2b80b015d8fb?source=rss-e089a7fd6016------2)
-- [This Is Why Hackers Don’t Start by Hacking — The Process Cycle Beginners Overlook](https://medium.com/@dhruvkapoor.atwork/this-is-why-hackers-dont-start-by-hacking-the-process-cycle-beginners-overlook-b6beef606b83?source=rss-e089a7fd6016------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
