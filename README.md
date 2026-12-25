@@ -25,8 +25,8 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [This field and Cybersecurity go hand in hand](https://medium.com/@dhruvkapoor.atwork/this-field-and-cybersecurity-go-hand-in-hand-f3afa18485b6?source=rss-e089a7fd6016------2)
 - [Tutorials Taught Me, Labs Tested Me — My Cybersecurity Reality Check](https://medium.com/@dhruvkapoor.atwork/tutorials-taught-me-labs-tested-me-my-cybersecurity-reality-check-fc401ec31f29?source=rss-e089a7fd6016------2)
-- [The More I Learn, the Less I Feel Like I Know](https://medium.com/@dhruvkapoor.atwork/the-more-i-learn-the-less-i-feel-like-i-know-7361d280efeb?source=rss-e089a7fd6016------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
