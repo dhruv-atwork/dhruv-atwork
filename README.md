@@ -25,8 +25,8 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Python for cybersecurity scripting? Learn this instead!](https://medium.com/@dhruvkapoor.atwork/python-for-cybersecurity-scripting-learn-this-instead-b5e09d489d43?source=rss-e089a7fd6016------2)
 - [This field and Cybersecurity go hand in hand](https://medium.com/@dhruvkapoor.atwork/this-field-and-cybersecurity-go-hand-in-hand-f3afa18485b6?source=rss-e089a7fd6016------2)
-- [Tutorials Taught Me, Labs Tested Me — My Cybersecurity Reality Check](https://medium.com/@dhruvkapoor.atwork/tutorials-taught-me-labs-tested-me-my-cybersecurity-reality-check-fc401ec31f29?source=rss-e089a7fd6016------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
