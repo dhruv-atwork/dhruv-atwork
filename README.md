@@ -25,10 +25,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [This Tool Indexes Weeks Old Intel for Reconnaissance](https://medium.com/@dhruvkapoor.atwork/this-tool-indexes-weeks-old-intel-for-reconnaissance-a7573eb570a7?source=rss-e089a7fd6016------2)
 - [Python for cybersecurity scripting? Learn this instead!](https://medium.com/@dhruvkapoor.atwork/python-for-cybersecurity-scripting-learn-this-instead-b5e09d489d43?source=rss-e089a7fd6016------2)
 - [This field and Cybersecurity go hand in hand](https://medium.com/@dhruvkapoor.atwork/this-field-and-cybersecurity-go-hand-in-hand-f3afa18485b6?source=rss-e089a7fd6016------2)
 - [Tutorials Taught Me, Labs Tested Me — My Cybersecurity Reality Check](https://medium.com/@dhruvkapoor.atwork/tutorials-taught-me-labs-tested-me-my-cybersecurity-reality-check-fc401ec31f29?source=rss-e089a7fd6016------2)
-- [The More I Learn, the Less I Feel Like I Know](https://medium.com/@dhruvkapoor.atwork/the-more-i-learn-the-less-i-feel-like-i-know-7361d280efeb?source=rss-e089a7fd6016------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
